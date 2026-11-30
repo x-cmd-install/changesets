@@ -7,7 +7,7 @@ about:
   latestVersion: "@changesets/cli@3.1.0"
   latestRelease: "@changesets/cli@3.1.0"
   latestPrerelease: "@changesets/cli@3.0.0-next.12"
-  collectedAt: 2026-11-29T08:15:03Z
+  collectedAt: 2026-11-30T09:34:01Z
 timeline:
   created: 2019-03-21
   lastCommit: 2026-11-27
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 12607
   watcher: 46
-  fork: 871
+  fork: 872
   release: 619
   contributor: 210
-  pullRequest: 1369
+  pullRequest: 1372
   issue: 828
 language:
   TypeScript: 945488
@@ -28,63 +28,63 @@ language:
 totalBytes: 949366
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 16
     mergedPR: 8
     openPR: 18
     closedIssue: 1
     openIssue: 5
-    commit: 0
+    commit: 10
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 16
     mergedPR: 12
-    openPR: 27
+    openPR: 28
     closedIssue: 4
-    openIssue: 11
-    commit: 0
+    openIssue: 9
+    commit: 13
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 28
     mergedPR: 26
-    openPR: 36
+    openPR: 37
     closedIssue: 7
     openIssue: 15
-    commit: 0
+    commit: 28
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 79
     mergedPR: 170
-    openPR: 44
+    openPR: 45
     closedIssue: 26
-    openIssue: 25
-    commit: 0
+    openIssue: 24
+    commit: 158
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 100
     mergedPR: 278
-    openPR: 47
+    openPR: 48
     closedIssue: 60
     openIssue: 37
-    commit: 0
+    commit: 293
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 100
     mergedPR: 355
-    openPR: 60
+    openPR: 61
     closedIssue: 117
     openIssue: 52
     commit: 399
 total:
   release: 619
   mergedPR: 894
-  openPR: 95
+  openPR: 96
   closedIssue: 626
   openIssue: 202
   commit: 998
 ---
 path: /home/runner/.x-repo/github.com/changesets/changesets
-collectedAt: 2026-11-29T08:15:05Z
+collectedAt: 2026-11-30T09:34:02Z
 loc:
   TypeScript:
     code: 29644
