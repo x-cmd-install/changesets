@@ -2,94 +2,94 @@ about:
   description: "🦋 A tool to manage versioning and changelogs with a focus on monorepos"
   license: MIT
   homepage: https://changesets.dev
-  head: c0b1d4c
+  head: 431986b
   archived: false
   latestVersion: "@changesets/cli@3.1.0"
   latestRelease: "@changesets/cli@3.1.0"
   latestPrerelease: "@changesets/cli@3.0.0-next.12"
-  collectedAt: 2026-12-01T18:53:17Z
+  collectedAt: 2026-12-03T00:11:22Z
 timeline:
   created: 2019-03-21
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-27
   lastRelease: 2026-11-27
   lastPrerelease: 2026-08-10
 popularity:
-  star: 12606
-  watcher: 46
+  star: 12607
+  watcher: 45
   fork: 873
   release: 619
-  contributor: 210
-  pullRequest: 1379
-  issue: 830
+  contributor: 211
+  pullRequest: 1382
+  issue: 831
 language:
-  TypeScript: 946569
+  TypeScript: 946938
   JavaScript: 214
-totalBytes: 946783
+totalBytes: 947152
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 16
-    mergedPR: 9
-    openPR: 21
-    closedIssue: 1
-    openIssue: 7
-    commit: 11
+    mergedPR: 8
+    openPR: 23
+    closedIssue: 2
+    openIssue: 6
+    commit: 12
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 16
-    mergedPR: 13
-    openPR: 29
-    closedIssue: 4
+    mergedPR: 14
+    openPR: 31
+    closedIssue: 5
     openIssue: 11
-    commit: 14
+    commit: 15
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 28
     mergedPR: 27
-    openPR: 40
-    closedIssue: 7
+    openPR: 42
+    closedIssue: 8
     openIssue: 17
-    commit: 29
+    commit: 30
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 79
-    mergedPR: 170
-    openPR: 48
+    mergedPR: 160
+    openPR: 50
     closedIssue: 26
     openIssue: 26
-    commit: 159
+    commit: 160
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 100
-    mergedPR: 279
-    openPR: 50
-    closedIssue: 60
-    openIssue: 39
-    commit: 294
+    mergedPR: 280
+    openPR: 52
+    closedIssue: 61
+    openIssue: 38
+    commit: 295
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 100
-    mergedPR: 356
-    openPR: 64
-    closedIssue: 117
+    mergedPR: 357
+    openPR: 66
+    closedIssue: 118
     openIssue: 54
-    commit: 400
+    commit: 401
 total:
   release: 619
-  mergedPR: 895
-  openPR: 99
-  closedIssue: 626
+  mergedPR: 896
+  openPR: 100
+  closedIssue: 627
   openIssue: 204
-  commit: 999
+  commit: 1000
 ---
 path: /home/runner/.x-repo/github.com/changesets/changesets
-collectedAt: 2026-12-01T18:53:19Z
+collectedAt: 2026-12-03T00:11:25Z
 loc:
   TypeScript:
-    code: 29660
+    code: 29670
     comments: 771
-    blanks: 2997
+    blanks: 2998
     files: 163
   Yaml:
     code: 3889
@@ -122,9 +122,9 @@ loc:
     blanks: 4813
     files: 68
 total:
-  code: 35403
+  code: 35413
   comments: 8382
-  blanks: 8718
+  blanks: 8719
   files: 286
 ---
 date: "2026-11-30"
