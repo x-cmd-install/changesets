@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `@changesets/cli@3.1.0` (2026-11-27)
-- **Last commit**: 2026-12-02
+- **Latest**: `@changesets/changelog-github@2.0.1` (2026-12-03)
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 12,607 · **Forks**: 873 · **Open issues**: 831 · **Contributors**: 211
+- **Stars**: 12,608 · **Forks**: 873 · **Open issues**: 831 · **Contributors**: 211
 
 ## Totals (cumulative)
 
-- **Releases**: 619 · **Merged PRs**: 896 · **Open PRs**: 100 · **Closed issues**: 627 · **Open issues**: 204 · **Commits**: 1000
+- **Releases**: 620 · **Merged PRs**: 897 · **Open PRs**: 100 · **Closed issues**: 627 · **Open issues**: 204 · **Commits**: 1001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 16 | 8 | 23 | 2 | 6 | 12 |
-| last60d | 2026-10-04 | 16 | 14 | 31 | 5 | 11 | 15 |
-| 90d | 2026-09-04 | 28 | 27 | 42 | 8 | 17 | 30 |
-| last180d | 2026-06-06 | 79 | 160 | 50 | 26 | 26 | 160 |
-| 360d | 2025-12-08 | 100 | 280 | 52 | 61 | 38 | 295 |
-| last720d | 2024-12-13 | 100 | 357 | 66 | 118 | 54 | 401 |
+| 30d | 2026-11-04 | 17 | 8 | 23 | 2 | 6 | 13 |
+| last60d | 2026-10-05 | 17 | 15 | 31 | 5 | 11 | 16 |
+| 90d | 2026-09-05 | 21 | 28 | 42 | 8 | 17 | 31 |
+| last180d | 2026-06-07 | 80 | 160 | 50 | 26 | 26 | 161 |
+| 360d | 2025-12-09 | 100 | 281 | 52 | 61 | 38 | 296 |
+| last720d | 2024-12-14 | 100 | 358 | 66 | 118 | 54 | 402 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for changesets lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:11:32Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:35:01Z._
