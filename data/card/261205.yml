@@ -1,0 +1,227 @@
+about:
+  description: "🦋 A tool to manage versioning and changelogs with a focus on monorepos"
+  license: MIT
+  homepage: https://changesets.dev
+  head: 38ee0a8
+  archived: false
+  latestVersion: "@changesets/changelog-github@2.0.1"
+  latestRelease: "@changesets/changelog-github@2.0.1"
+  latestPrerelease: "@changesets/cli@3.0.0-next.12"
+  collectedAt: 2026-12-05T08:38:49Z
+timeline:
+  created: 2019-03-21
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
+  lastPrerelease: 2026-08-10
+popularity:
+  star: 12606
+  watcher: 45
+  fork: 874
+  release: 620
+  contributor: 211
+  pullRequest: 1384
+  issue: 831
+language:
+  TypeScript: 949020
+  JavaScript: 214
+totalBytes: 949234
+recent:
+  last30d:
+    since: 2026-11-05
+    release: 17
+    mergedPR: 9
+    openPR: 23
+    closedIssue: 2
+    openIssue: 6
+    commit: 14
+  last60d:
+    since: 2026-10-06
+    release: 17
+    mergedPR: 16
+    openPR: 31
+    closedIssue: 5
+    openIssue: 11
+    commit: 17
+  last90d:
+    since: 2026-09-06
+    release: 21
+    mergedPR: 24
+    openPR: 41
+    closedIssue: 7
+    openIssue: 17
+    commit: 32
+  last180d:
+    since: 2026-06-08
+    release: 80
+    mergedPR: 157
+    openPR: 50
+    closedIssue: 27
+    openIssue: 25
+    commit: 162
+  last360d:
+    since: 2025-12-10
+    release: 100
+    mergedPR: 282
+    openPR: 52
+    closedIssue: 62
+    openIssue: 37
+    commit: 297
+  last720d:
+    since: 2024-12-15
+    release: 100
+    mergedPR: 359
+    openPR: 66
+    closedIssue: 118
+    openIssue: 53
+    commit: 403
+total:
+  release: 620
+  mergedPR: 898
+  openPR: 100
+  closedIssue: 628
+  openIssue: 203
+  commit: 1002
+---
+path: /home/runner/.x-repo/github.com/changesets/changesets
+collectedAt: 2026-12-05T08:38:56Z
+loc:
+  TypeScript:
+    code: 29736
+    comments: 771
+    blanks: 3009
+    files: 163
+  Yaml:
+    code: 3889
+    comments: 13
+    blanks: 877
+    files: 8
+  Json:
+    code: 1119
+    comments: 0
+    blanks: 0
+    files: 29
+  Svg:
+    code: 307
+    comments: 0
+    blanks: 0
+    files: 16
+  JavaScript:
+    code: 7
+    comments: 0
+    blanks: 2
+    files: 1
+  Toml:
+    code: 5
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7492
+    blanks: 4816
+    files: 68
+total:
+  code: 35479
+  comments: 8385
+  blanks: 8733
+  files: 286
+---
+date: "2026-11-30"
+repo:
+  name: github.com/changesets/changesets
+  commit: e7b07117723c9c24568a48a35638aa582958315e
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 7.9
+checks:
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 11 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Token-Permissions
+    score: 10
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:47'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/ci.yml:48'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:28'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:50'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:84'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/publish.yml:108'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:15'
+      - 'Info: found token with ''none'' permissions: .github/workflows/pkg-pr-new.yml:1'
+      - 'Info: found token with ''none'' permissions: .github/workflows/publish.yml:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
+  - name: Branch-Protection
+    score: 5
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Info: ''up-to-date branches'' is required to merge on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: github.com/changesets/.github/SECURITY.md:1'
+      - 'Info: Found linked content: github.com/changesets/.github/SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/changesets/.github/SECURITY.md:1'
+      - 'Info: Found text in security policy: github.com/changesets/.github/SECURITY.md:1'
+  - name: Pinned-Dependencies
+    score: 9
+    reason: dependency not pinned by hash detected -- score normalized to 9
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/changesets/changesets/ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:52: update your workflow using https://app.stepsecurity.io/secureworkflow/changesets/changesets/ci.yml/main?enable=pin'
+      - 'Info:   1 out of   3 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   6 out of   6 third-party GitHubAction dependencies pinned'
+  - name: SAST
+    score: 3
+    reason: SAST tool is not run on all commits -- score normalized to 3
+    details:
+      - 'Warn: 9 commits out of 30 are checked with a SAST tool'
+---
