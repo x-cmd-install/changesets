@@ -14,11 +14,11 @@ x install changesets
 
 ## Code insight
 
-Total: **34,997** lines of code across **217** files in the top 5 languages.
+Total: **35,063** lines of code across **217** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 29,670 | 771 | 2,998 | 163 |
+| TypeScript | 29,736 | 771 | 3,009 | 163 |
 | Yaml | 3,889 | 13 | 877 | 8 |
 | Json | 1,119 | 0 | 0 | 29 |
 | Svg | 307 | 0 | 0 | 16 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `@changesets/changelog-github@2.0.1` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 12,608 · **Forks**: 873 · **Open issues**: 831 · **Contributors**: 211
+- **Stars**: 12,606 · **Forks**: 874 · **Open issues**: 831 · **Contributors**: 211
 
 ## Totals (cumulative)
 
-- **Releases**: 620 · **Merged PRs**: 897 · **Open PRs**: 100 · **Closed issues**: 627 · **Open issues**: 204 · **Commits**: 1001
+- **Releases**: 620 · **Merged PRs**: 898 · **Open PRs**: 100 · **Closed issues**: 628 · **Open issues**: 203 · **Commits**: 1002
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 17 | 8 | 23 | 2 | 6 | 13 |
-| last60d | 2026-10-05 | 17 | 15 | 31 | 5 | 11 | 16 |
-| 90d | 2026-09-05 | 21 | 28 | 42 | 8 | 17 | 31 |
-| last180d | 2026-06-07 | 80 | 160 | 50 | 26 | 26 | 161 |
-| 360d | 2025-12-09 | 100 | 281 | 52 | 61 | 38 | 296 |
-| last720d | 2024-12-14 | 100 | 358 | 66 | 118 | 54 | 402 |
+| 30d | 2026-11-05 | 17 | 9 | 23 | 2 | 6 | 14 |
+| last60d | 2026-10-06 | 17 | 16 | 31 | 5 | 11 | 17 |
+| 90d | 2026-09-06 | 21 | 24 | 41 | 7 | 17 | 32 |
+| last180d | 2026-06-08 | 80 | 157 | 50 | 27 | 25 | 162 |
+| 360d | 2025-12-10 | 100 | 282 | 52 | 62 | 37 | 297 |
+| last720d | 2024-12-15 | 100 | 359 | 66 | 118 | 53 | 403 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for changesets lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:35:01Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:39:09Z._
