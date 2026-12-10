@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,610 · **Forks**: 872 · **Open issues**: 832 · **Contributors**: 211
+- **Stars**: 12,612 · **Forks**: 876 · **Open issues**: 832 · **Contributors**: 211
 
 ## Totals (cumulative)
 
-- **Releases**: 620 · **Merged PRs**: 899 · **Open PRs**: 101 · **Closed issues**: 629 · **Open issues**: 203 · **Commits**: 1003
+- **Releases**: 620 · **Merged PRs**: 899 · **Open PRs**: 104 · **Closed issues**: 629 · **Open issues**: 203 · **Commits**: 1003
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 17 | 10 | 24 | 3 | 6 | 13 |
-| last60d | 2026-10-10 | 17 | 17 | 32 | 5 | 11 | 18 |
-| 90d | 2026-09-10 | 21 | 22 | 40 | 8 | 17 | 27 |
-| last180d | 2026-06-12 | 80 | 145 | 50 | 28 | 25 | 152 |
-| 360d | 2025-12-14 | 100 | 282 | 53 | 60 | 36 | 297 |
-| last720d | 2024-12-19 | 100 | 360 | 67 | 119 | 53 | 400 |
+| 30d | 2026-11-10 | 17 | 10 | 24 | 3 | 5 | 13 |
+| last60d | 2026-10-11 | 17 | 17 | 35 | 5 | 11 | 18 |
+| 90d | 2026-09-11 | 21 | 22 | 43 | 8 | 17 | 27 |
+| last180d | 2026-06-13 | 80 | 144 | 53 | 28 | 25 | 152 |
+| 360d | 2025-12-15 | 100 | 282 | 56 | 60 | 36 | 297 |
+| last720d | 2024-12-20 | 100 | 360 | 70 | 119 | 53 | 400 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for changesets lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:18:24Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:57:33Z._
