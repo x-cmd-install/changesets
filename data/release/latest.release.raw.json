@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/changesets/changesets/releases/467500118",
-  "assets_url": "https://api.github.com/repos/changesets/changesets/releases/467500118/assets",
-  "upload_url": "https://uploads.github.com/repos/changesets/changesets/releases/467500118/assets{?name,label}",
-  "html_url": "https://github.com/changesets/changesets/releases/tag/%40changesets/changelog-github%402.0.1",
-  "id": 467500118,
+  "url": "https://api.github.com/repos/changesets/changesets/releases/478973421",
+  "assets_url": "https://api.github.com/repos/changesets/changesets/releases/478973421/assets",
+  "upload_url": "https://uploads.github.com/repos/changesets/changesets/releases/478973421/assets{?name,label}",
+  "html_url": "https://github.com/changesets/changesets/releases/tag/%40changesets/cli%403.2.0",
+  "id": 478973421,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOCo1SFM4b3XxW",
-  "tag_name": "@changesets/changelog-github@2.0.1",
+  "node_id": "RE_kwDOCo1SFM4cjI3t",
+  "tag_name": "@changesets/cli@3.2.0",
   "target_commitish": "main",
-  "name": "@changesets/changelog-github@2.0.1",
+  "name": "@changesets/cli@3.2.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-03T08:54:41Z",
-  "updated_at": "2026-12-03T09:21:46Z",
-  "published_at": "2026-12-03T09:21:46Z",
+  "created_at": "2026-12-11T21:19:22Z",
+  "updated_at": "2026-12-11T23:18:07Z",
+  "published_at": "2026-12-11T23:18:07Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/changesets/changesets/tarball/@changesets/changelog-github@2.0.1",
-  "zipball_url": "https://api.github.com/repos/changesets/changesets/zipball/@changesets/changelog-github@2.0.1",
-  "body": "### Patch Changes\n\n- [#2419](https://github.com/changesets/changesets/pull/2419) [`431986b`](https://github.com/changesets/changesets/commit/431986b8a608e649a1bd051244dc08624352aadf) Thanks [@phatstraws](https://github.com/phatstraws)! - Added back the lost space between authors in generated changelogs (`Thanks @foo,@bar` -> `@foo, @bar`)"
+  "tarball_url": "https://api.github.com/repos/changesets/changesets/tarball/@changesets/cli@3.2.0",
+  "zipball_url": "https://api.github.com/repos/changesets/changesets/zipball/@changesets/cli@3.2.0",
+  "body": "### Minor Changes\n\n- [#2392](https://github.com/changesets/changesets/pull/2392) [`38ee0a8`](https://github.com/changesets/changesets/commit/38ee0a85bbf6975e1846a97013e370c1aec790df) Thanks [@beeequeue](https://github.com/beeequeue)! - Added `--allow-no-changes` to the `status` and `version` commands, which makes them exit with code 0 if no changesets are found.\n\n  _This should make them behave how they did in v2._\n\n### Patch Changes\n\n- [#2391](https://github.com/changesets/changesets/pull/2391) [`e396840`](https://github.com/changesets/changesets/commit/e396840fa3fd1125e8b0a3705c728196716ad7e8) Thanks [@beeequeue](https://github.com/beeequeue)! - Fixed `version` command looking for `.changeset/` in the cwd instead of the root workspace\n\n- [#2431](https://github.com/changesets/changesets/pull/2431) [`ae21741`](https://github.com/changesets/changesets/commit/ae21741a4e15598cd9346ff88a3b102a64c29714) Thanks [@Andarist](https://github.com/Andarist)! - Fixed interactive 2FA in `changeset publish` on Windows, where the terminal was left in raw mode and the package manager could not react to key presses, such as Enter to open the authentication URL.\n\n- [#2432](https://github.com/changesets/changesets/pull/2432) [`41c930d`](https://github.com/changesets/changesets/commit/41c930d87d0209834eda4d4ec5e91bd8bbdd9cc2) Thanks [@beeequeue](https://github.com/beeequeue)! - Removed extra whitespace in new changesets' frontmatter\n- Updated dependencies [[`41c930d`](https://github.com/changesets/changesets/commit/41c930d87d0209834eda4d4ec5e91bd8bbdd9cc2)]:\n  - @changesets/write@1.1.1"
 }
