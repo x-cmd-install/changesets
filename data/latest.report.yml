@@ -7,7 +7,7 @@ about:
   latestVersion: "@changesets/cli@3.2.0"
   latestRelease: "@changesets/cli@3.2.0"
   latestPrerelease: "@changesets/cli@3.0.0-next.12"
-  collectedAt: 2026-12-16T13:22:05Z
+  collectedAt: 2026-12-17T07:13:04Z
 timeline:
   created: 2019-03-21
   lastCommit: 2026-12-16
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-11
   lastPrerelease: 2026-08-10
 popularity:
-  star: 12623
+  star: 12622
   watcher: 43
-  fork: 878
+  fork: 880
   release: 622
   contributor: 212
-  pullRequest: 1399
+  pullRequest: 1400
   issue: 832
 language:
   TypeScript: 953674
@@ -28,63 +28,63 @@ language:
 totalBytes: 953888
 recent:
   last30d:
-    since: 2026-11-16
+    since: 2026-11-17
     release: 19
     mergedPR: 14
-    openPR: 19
-    closedIssue: 4
+    openPR: 20
+    closedIssue: 3
     openIssue: 4
     commit: 17
   last60d:
-    since: 2026-10-17
+    since: 2026-10-18
     release: 19
     mergedPR: 21
     openPR: 31
-    closedIssue: 6
-    openIssue: 8
+    closedIssue: 4
+    openIssue: 7
     commit: 22
   last90d:
-    since: 2026-09-17
+    since: 2026-09-18
     release: 19
     mergedPR: 25
-    openPR: 37
+    openPR: 38
     closedIssue: 9
     openIssue: 14
     commit: 26
   last180d:
-    since: 2026-06-19
+    since: 2026-06-20
     release: 82
     mergedPR: 146
-    openPR: 51
+    openPR: 52
     closedIssue: 28
     openIssue: 22
     commit: 148
   last360d:
-    since: 2025-12-21
+    since: 2025-12-22
     release: 100
     mergedPR: 286
-    openPR: 54
+    openPR: 55
     closedIssue: 61
-    openIssue: 35
+    openIssue: 34
     commit: 302
   last720d:
-    since: 2024-12-26
+    since: 2024-12-27
     release: 100
     mergedPR: 364
-    openPR: 68
+    openPR: 69
     closedIssue: 120
     openIssue: 52
     commit: 405
 total:
   release: 622
   mergedPR: 904
-  openPR: 102
+  openPR: 103
   closedIssue: 630
   openIssue: 202
   commit: 1008
 ---
 path: /home/runner/.x-repo/github.com/changesets/changesets
-collectedAt: 2026-12-16T13:22:06Z
+collectedAt: 2026-12-17T07:13:06Z
 loc:
   TypeScript:
     code: 29858
