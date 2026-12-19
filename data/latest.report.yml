@@ -7,7 +7,7 @@ about:
   latestVersion: "@changesets/cli@3.2.0"
   latestRelease: "@changesets/cli@3.2.0"
   latestPrerelease: "@changesets/cli@3.0.0-next.12"
-  collectedAt: 2026-12-18T06:08:31Z
+  collectedAt: 2026-12-19T05:56:00Z
 timeline:
   created: 2019-03-21
   lastCommit: 2026-12-17
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-11
   lastPrerelease: 2026-08-10
 popularity:
-  star: 12624
+  star: 12626
   watcher: 43
   fork: 884
   release: 622
@@ -28,7 +28,7 @@ language:
 totalBytes: 953888
 recent:
   last30d:
-    since: 2026-11-18
+    since: 2026-11-19
     release: 19
     mergedPR: 14
     openPR: 22
@@ -36,7 +36,7 @@ recent:
     openIssue: 5
     commit: 18
   last60d:
-    since: 2026-10-19
+    since: 2026-10-20
     release: 19
     mergedPR: 21
     openPR: 33
@@ -44,23 +44,23 @@ recent:
     openIssue: 8
     commit: 23
   last90d:
-    since: 2026-09-19
+    since: 2026-09-20
     release: 19
-    mergedPR: 26
-    openPR: 40
-    closedIssue: 9
+    mergedPR: 23
+    openPR: 38
+    closedIssue: 8
     openIssue: 15
     commit: 27
   last180d:
-    since: 2026-06-21
+    since: 2026-06-22
     release: 82
-    mergedPR: 147
+    mergedPR: 141
     openPR: 54
     closedIssue: 28
     openIssue: 23
     commit: 149
   last360d:
-    since: 2025-12-23
+    since: 2025-12-24
     release: 100
     mergedPR: 287
     openPR: 57
@@ -68,7 +68,7 @@ recent:
     openIssue: 35
     commit: 303
   last720d:
-    since: 2024-12-28
+    since: 2024-12-29
     release: 100
     mergedPR: 365
     openPR: 69
@@ -84,7 +84,7 @@ total:
   commit: 1009
 ---
 path: /home/runner/.x-repo/github.com/changesets/changesets
-collectedAt: 2026-12-18T06:08:34Z
+collectedAt: 2026-12-19T05:56:02Z
 loc:
   TypeScript:
     code: 29858
