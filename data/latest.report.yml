@@ -7,7 +7,7 @@ about:
   latestVersion: "@changesets/cli@3.2.0"
   latestRelease: "@changesets/cli@3.2.0"
   latestPrerelease: "@changesets/cli@3.0.0-next.12"
-  collectedAt: 2026-12-27T06:30:41Z
+  collectedAt: 2026-12-29T07:49:18Z
 timeline:
   created: 2019-03-21
   lastCommit: 2026-12-21
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-11
   lastPrerelease: 2026-08-10
 popularity:
-  star: 12642
-  watcher: 43
-  fork: 890
+  star: 12643
+  watcher: 44
+  fork: 892
   release: 622
   contributor: 213
-  pullRequest: 1411
+  pullRequest: 1414
   issue: 834
 language:
   TypeScript: 956645
@@ -28,63 +28,63 @@ language:
 totalBytes: 956859
 recent:
   last30d:
-    since: 2026-11-27
-    release: 19
+    since: 2026-11-29
+    release: 3
     mergedPR: 9
-    openPR: 24
+    openPR: 25
     closedIssue: 2
     openIssue: 4
-    commit: 14
+    commit: 9
   last60d:
-    since: 2026-10-28
+    since: 2026-10-30
     release: 19
     mergedPR: 20
-    openPR: 36
+    openPR: 37
     closedIssue: 5
-    openIssue: 8
+    openIssue: 7
     commit: 23
   last90d:
-    since: 2026-09-28
+    since: 2026-09-30
     release: 19
     mergedPR: 24
-    openPR: 44
+    openPR: 46
     closedIssue: 8
     openIssue: 13
     commit: 25
   last180d:
-    since: 2026-06-30
+    since: 2026-07-02
     release: 75
-    mergedPR: 125
-    openPR: 59
-    closedIssue: 25
+    mergedPR: 119
+    openPR: 61
+    closedIssue: 23
     openIssue: 23
-    commit: 132
+    commit: 120
   last360d:
-    since: 2026-01-01
+    since: 2026-01-03
     release: 100
     mergedPR: 287
-    openPR: 62
+    openPR: 64
     closedIssue: 61
     openIssue: 35
     commit: 304
   last720d:
-    since: 2025-01-06
+    since: 2025-01-08
     release: 100
     mergedPR: 366
-    openPR: 74
+    openPR: 76
     closedIssue: 121
     openIssue: 52
     commit: 407
 total:
   release: 622
   mergedPR: 906
-  openPR: 110
+  openPR: 112
   closedIssue: 631
   openIssue: 203
   commit: 1010
 ---
 path: /home/runner/.x-repo/github.com/changesets/changesets
-collectedAt: 2026-12-27T06:30:43Z
+collectedAt: 2026-12-29T07:49:21Z
 loc:
   TypeScript:
     code: 29915
